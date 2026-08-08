@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>BusTuga Horários</title>
+    <meta name="title" content="BusTuga Horários - UNIR & Pacense" />
+    <meta name="description" content="Consulte horários de autocarros em tempo real para o Polo Universitário e Vale do Sousa. Gestão inteligente de feriados e alarmes." />
+
+    <!-- PWA / Standalone Mode Settings -->
+    <link rel="manifest" href="./assets/manifest-yDB0a_7U.json" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="BusTuga" />
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bustuga.app/" />
+    <meta property="og:title" content="BusTuga Horários - UNIR & Pacense" />
+    <meta property="og:description" content="Autocarros Porto (Polo) <-> Vale do Sousa. Horários atualizados, alarmes e distinção de operadoras." />
+    <!-- Imagem gerada dinamicamente para combinar com o Dark Mode da App (Slate-900) -->
+    <meta property="og:image" content="https://placehold.co/1200x630/0f172a/ffffff/png?text=BusTuga+Hor%C3%A1rios%0AUNIR+%7C+Pacense&font=roboto" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://bustuga.app/" />
+    <meta property="twitter:title" content="BusTuga Horários - UNIR & Pacense" />
+    <meta property="twitter:description" content="Autocarros Porto (Polo) <-> Vale do Sousa. Horários atualizados e alarmes." />
+    <meta property="twitter:image" content="https://placehold.co/1200x630/0f172a/ffffff/png?text=BusTuga+Hor%C3%A1rios%0AUNIR+%7C+Pacense&font=roboto" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            animation: {
+              marquee: 'marquee 25s linear infinite',
+            },
+            keyframes: {
+              marquee: {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-100%)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+  <script type="module" crossorigin src="./assets/index-DcvYhPto.js"></script>
+</head>
+  <body class="bg-slate-100 dark:bg-slate-900 transition-colors duration-300">
+    <div id="root"></div>
+</body>
+</html>
